@@ -7,8 +7,8 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
 
-> Pattern Recognition (Prof. Dr. Raja Hashim Ali) · Advanced Research Methodologies (Shan Faiz)
-> University of Europe for Applied Sciences, Potsdam · Winter 2026
+> Pattern Recognition (Prof. Dr. Raja Hashim Ali) · Advanced Research Methodologies (Shan Faiz)<br>
+> University of Europe for Applied Sciences, Potsdam · Winter 2026<br>
 > **Authors:** Manoj Kumar Reddy Katta · Ankith Mandalmane Chandregowda
 
 ---
