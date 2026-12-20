@@ -2,7 +2,7 @@
 
 **Temporal CNN vs. tree-based classifier on N-BaIoT, evaluated with leave-one-device-out and recall at a fixed 1% false-positive rate**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461938.svg)](https://doi.org/10.5281/zenodo.25461938)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
