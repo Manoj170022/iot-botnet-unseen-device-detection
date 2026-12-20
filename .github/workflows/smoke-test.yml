@@ -1,0 +1,13 @@
+name: smoke-test
+on: [push, pull_request]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas scikit-learn tensorflow-cpu lightgbm matplotlib joblib
+      - run: bash scripts/smoke_test.sh

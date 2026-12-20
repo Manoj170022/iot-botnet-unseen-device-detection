@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "IoT Botnet Detection on Devices Excluded from Training: Temporal CNN vs. Tree-Based Classifier"
+authors:
+  - family-names: Katta
+    given-names: Manoj Kumar Reddy
+    affiliation: "University of Europe for Applied Sciences"
+  - family-names: Mandalmane Chandregowda
+    given-names: Ankith
+    affiliation: "University of Europe for Applied Sciences"
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/Manoj170022/iot-botnet-unseen-device-detection"
+doi: 10.5281/zenodo.XXXXXXX
+keywords:
+  - IoT security
+  - botnet detection
+  - N-BaIoT
+  - convolutional neural network
+  - leave-one-device-out
+  - pattern recognition

@@ -1,0 +1,7 @@
+,benign,gafgyt_combo,gafgyt_junk,gafgyt_scan,gafgyt_tcp,gafgyt_udp
+benign,13488,1,0,10,1,0
+gafgyt_combo,1,13047,452,0,0,0
+gafgyt_junk,0,33,13465,2,0,0
+gafgyt_scan,2,26,1,13471,0,0
+gafgyt_tcp,0,0,0,0,9053,4447
+gafgyt_udp,0,0,0,1,9005,4494

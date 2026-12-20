@@ -1,0 +1,7 @@
+,windows,share_%
+benign,13500,16.7
+gafgyt_combo,13500,16.7
+gafgyt_junk,13500,16.7
+gafgyt_scan,13500,16.7
+gafgyt_tcp,13500,16.7
+gafgyt_udp,13500,16.7

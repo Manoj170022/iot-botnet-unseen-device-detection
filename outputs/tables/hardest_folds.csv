@@ -1,0 +1,7 @@
+model,test_device,device_name,recall_at_1pct_fpr,achieved_fpr
+MobileNetV2 (TL),7,Samsung webcam,0.9962666666666666,0.0
+MobileNetV2 (TL),5,Provision 737E cam,0.9970666666666667,0.004666666666666667
+MobileNetV2 (TL),2,Ecobee thermostat,0.9981333333333333,0.0
+MobileNetV2 (TL),4,Philips baby mon.,0.9985333333333334,0.0
+MobileNetV2 (TL),9,SimpleHome 1003 cam,0.9994666666666666,0.0006666666666666666
+MobileNetV2 (TL),6,Provision 838 cam,0.9998666666666667,0.18533333333333332

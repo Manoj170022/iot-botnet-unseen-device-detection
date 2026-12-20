@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+      benign      1.000     0.999     0.999     13500
+gafgyt_combo      0.995     0.966     0.981     13500
+ gafgyt_junk      0.967     0.997     0.982     13500
+ gafgyt_scan      0.999     0.998     0.998     13500
+  gafgyt_tcp      0.501     0.671     0.574     13500
+  gafgyt_udp      0.503     0.333     0.401     13500
+
+    accuracy                          0.827     81000
+   macro avg      0.828     0.827     0.823     81000
+weighted avg      0.828     0.827     0.823     81000

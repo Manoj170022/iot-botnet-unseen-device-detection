@@ -1,0 +1,14 @@
+{
+  "title": "IoT Botnet Detection on Devices Excluded from Training: Temporal CNN vs. Tree-Based Classifier",
+  "description": "Code, notebook and Streamlit front end for a Pattern Recognition course project (University of Europe for Applied Sciences, Winter 2026). A temporal CNN and a LightGBM classifier (plus a MobileNetV2 transfer-learning baseline) are compared on the N-BaIoT dataset using leave-one-device-out evaluation over the attack classes shared by all nine devices, reporting attack recall at a fixed 1% false-positive rate.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Katta, Manoj Kumar Reddy", "affiliation": "University of Europe for Applied Sciences"},
+    {"name": "Mandalmane Chandregowda, Ankith", "affiliation": "University of Europe for Applied Sciences"}
+  ],
+  "keywords": ["IoT security", "botnet detection", "N-BaIoT", "CNN", "leave-one-device-out", "pattern recognition"],
+  "related_identifiers": [
+    {"identifier": "https://archive.ics.uci.edu/dataset/442/detection+of+iot+botnet+attacks+n+baiot", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}

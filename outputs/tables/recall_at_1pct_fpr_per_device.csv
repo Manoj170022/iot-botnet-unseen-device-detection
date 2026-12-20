@@ -1,0 +1,10 @@
+test_device,device_name,Temporal CNN,LightGBM,MobileNetV2 (TL)
+1,Danmini doorbell,1.0,1.0,1.0
+2,Ecobee thermostat,1.0,1.0,0.998
+3,Ennio doorbell,1.0,1.0,1.0
+4,Philips baby mon.,1.0,1.0,0.999
+5,Provision 737E cam,1.0,1.0,0.997
+6,Provision 838 cam,1.0,1.0,1.0
+7,Samsung webcam,1.0,1.0,0.996
+8,SimpleHome 1002 cam,1.0,1.0,1.0
+9,SimpleHome 1003 cam,1.0,1.0,0.999
